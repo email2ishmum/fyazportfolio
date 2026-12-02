@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cream: #EDE8E0;
+  --color-cream-deep: #E4DDD2;
+  --color-charcoal: #181818;
+  --color-body: #5C5852;
+  --color-terracotta: #D95D39;
+  --color-hairline: #D8D3CA;
+}
+
+:root {
+  --canvas: #EDE8E0;
+  --surface: #F7F5F0;
+  --text-primary: #181818;
+  --text-secondary: #5C5852;
+  --hairline: #D8D3CA;
+  --accent: #D95D39;
+  --track-base: #C8C0B4;
+}
+
+.dark {
+  --canvas: #141312;
+  --surface: #1E1D1B;
+  --text-primary: #F2EFE9;
+  --text-secondary: #A39E95;
+  --hairline: #2B2926;
+  --accent: #E66C47;
+  --track-base: #2E2C29;
+}
+
+@layer base {
+  html {
+    background-color: var(--canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--text-primary);
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Circular-ripple View Transitions API rules */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+/* Graceful fallback transition for browsers without startViewTransition */
+html.theme-transition-fallback,
+html.theme-transition-fallback * {
+  transition:
+    background-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    stroke 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    fill 300ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+.studio-video-mask {
+  -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, black 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, black 58%, transparent 100%);
+}
+
+.walker-shadow {
+  filter: drop-shadow(0 12px 12px rgba(24, 24, 24, 0.2));
+}
+
+.dark .walker-shadow {
+  filter: drop-shadow(0 14px 16px rgba(0, 0, 0, 0.55));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

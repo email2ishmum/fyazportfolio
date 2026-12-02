@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fyaz.dpdns.org/sitemap.xml
