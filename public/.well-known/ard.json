@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:fyaz.dpdns.org:portfolio",
+      "displayName": "Fyaz Bin Yousuf Portfolio",
+      "type": "text/markdown",
+      "url": "https://fyaz.dpdns.org/llms.txt",
+      "description": "An AI-readable overview of Fyaz Bin Yousuf's civil engineering projects, renewable energy research, software systems, and professional experience.",
+      "representativeQueries": [
+        "What civil engineering and construction projects has Fyaz Bin Yousuf led?",
+        "Tell me about JOLKIRON floating solar and smart aquaculture research.",
+        "What ERP and web software systems has Fyaz Bin Yousuf built?"
+      ]
+    }
+  ]
+}
