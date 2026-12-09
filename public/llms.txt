@@ -1,0 +1,59 @@
+# Fyaz Bin Yousuf — Portfolio
+
+> Fyaz Bin Yousuf is a Dhaka-based civil engineer and digital builder specializing in project engineering, renewable energy, smart aquaculture, ERP systems, and e-commerce ventures.
+
+## Portfolio
+
+- [Fyaz Bin Yousuf Portfolio](https://fyaz.dpdns.org/)
+  - Interactive scrollytelling portfolio covering civil engineering, renewable energy research, digital construction, software systems, entrepreneurship, census field leadership, and humanitarian work.
+  - Primary role: Project Engineer and Digital Builder.
+  - Location: Dhaka, Bangladesh.
+
+## Civil Engineering and Construction
+
+- [Bag-A-Rahmat Holdings](https://fyaz.dpdns.org/#bag-a-rahmat)
+  - Leads site execution for a ৳22.8 crore B+G+10 commercial building in Dhaka.
+  - Manages a 20-person site team and approximately ৳1.65 crore in procurement.
+  - Applies BNBC and ACI QA/QC practices, including rebar checks, slump tests, cube-strength tracking, and bar-bending inspections.
+  - Defined 80% of the functional requirements for a custom Site ERP covering inventory, indents, and progress billing.
+  - Achieved 25% savings under initial quotations for key work packages.
+
+## Renewable Energy and Aquaculture
+
+- [JOLKIRON: Floating Solar and Smart Aquaculture](https://fyaz.dpdns.org/#jolkiron)
+  - Integrated floating photovoltaic generation with automated pond aeration.
+  - Uses dissolved oxygen, water temperature, pH, and solar telemetry to control DC aeration duty cycles.
+  - Selected as a SREDA and GIZ finalist at SFURON 2026.
+  - [JOLKIRON technical publication](https://doi.org/10.13140/RG.2.2.26028.42886)
+  - [Balu Lake Water Quality Study](https://doi.org/10.13140/RG.2.2.24857.17769)
+
+## Software and Automation
+
+- [Nexovia IT](https://fyaz.dpdns.org/#nexovia-it)
+  - Part-time Software Engineer developing web applications, construction ERPs, and HRM systems.
+  - Delivered more than 10 production web systems using React, Next.js, Django, and Cloudflare.
+  - [Nexovia IT website](https://nexoviait.com)
+
+## Entrepreneurship
+
+- [Hurricane Lamps](https://fyaz.dpdns.org/#hurricane-lamps)
+  - Founder of a direct-to-consumer rechargeable cordless lighting venture.
+  - Oversees product curation, brand identity, fulfillment, storefront operations, and quality control.
+  - [Hurricane Lamps store](https://hurricane-lamps.com)
+
+## Public and Field Leadership
+
+- [National Census 2022](https://fyaz.dpdns.org/#national-census)
+  - Served as an Enumerator Supervisor for Bangladesh Bureau of Statistics.
+  - Led six enumerators covering more than 800 households.
+  - Maintained 98% validated digital dataset accuracy.
+
+- [Feni Flood Relief](https://fyaz.dpdns.org/#feni-relief)
+  - Emergency rescue and relief volunteer during severe flooding in August 2024.
+  - Supported boat-based logistics and distribution of emergency food supplies.
+
+## Contact and Public Profiles
+
+- [LinkedIn](https://linkedin.com/in/fyaz-bin-yousuf)
+- [Email](mailto:email2ishmum@gmail.com)
+- [Download resume](https://assets.fyaz.dpdns.org/docs/Fyaz-Bin-Yousuf-Resume.pdf)
