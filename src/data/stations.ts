@@ -215,9 +215,9 @@ export const STATIONS: StationItem[] = [
     category: 'FEATURED PROJECT',
     navSection: 'projects',
     heading: 'JOLKIRON',
-    subtitle: 'Floating Solar & Smart Aquaculture System',
+    subtitle: 'Floating Solar for Fish Ponds',
     summary:
-      'Integrated floating photovoltaic arrays with automated water aeration for sustainable dual-use energy and fisheries.',
+      'Jolkiron explores how floating solar can power pond aeration in Bangladesh. The project combines solar generation, dissolved oxygen monitoring, and weather-based alerts.',
     mediaType: 'video-studio',
     mediaSrc: 'https://assets.fyaz.dpdns.org/videos/03-jolkiron.mp4',
     fallbackVisual: 'jolkiron',
